@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/insertion_sort/Main/Main.iml" filepath="$PROJECT_DIR$/insertion_sort/Main/Main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/bubble_sort/bubble_sort.iml" filepath="$PROJECT_DIR$/bubble_sort/bubble_sort.iml" />
+      <module fileurl="file://$PROJECT_DIR$/merge_sort/merge_sort.iml" filepath="$PROJECT_DIR$/merge_sort/merge_sort.iml" />
+      <module fileurl="file://$PROJECT_DIR$/quick_sort/quick_sort.iml" filepath="$PROJECT_DIR$/quick_sort/quick_sort.iml" />
+      <module fileurl="file://$PROJECT_DIR$/selection_sort/selection_sort.iml" filepath="$PROJECT_DIR$/selection_sort/selection_sort.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/sort_algo.iml" filepath="$PROJECT_DIR$/.idea/sort_algo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/insertion_sort/untitled/untitled.iml" filepath="$PROJECT_DIR$/insertion_sort/untitled/untitled.iml" />
+    </modules>
+  </component>
+</project>

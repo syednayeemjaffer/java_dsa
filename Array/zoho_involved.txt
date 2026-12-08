@@ -1,0 +1,166 @@
+Zoho Sheet Matches for the Current Array Folder
+================================================
+
+Scope
+-----
+Compared the problem folders currently in this directory with all Round 2 and
+Round 3 topics in the provided Zoho interview sheet. “Direct match” means the
+same task or essentially the same core operation. “Method overlap” means the
+same algorithmic technique can be reused, but the requirement is different.
+The sheet’s priority labels are its author's estimates, not official Zoho
+classifications.
+
+DIRECT / VERY CLOSE MATCHES
+---------------------------
+
+1. Two Sum
+   Zoho: Round 2 Q73 — Two Numbers With Given Sum (Sorted Array).
+   Same target-sum question. The Zoho version explicitly has a sorted array,
+   so its natural solution is two pointers; the common unsorted LeetCode
+   version may use a hash map.
+
+2. 118. Pascal's Triangle
+   Zoho: Round 2 Q55 — Pascal's Triangle Pattern.
+   Same output and row-generation logic.
+   Also related to Round 2 Q64 — Triangles in Pascal's Triangle, which builds
+   on the same triangle and its values.
+
+3. 2460. Apply Operations to an Array
+   Zoho: Round 2 Q4 — Merge Equal Neighbours, Zeros at End.
+   Essentially the same operation: merge equal adjacent values by doubling
+   one and zeroing the next slot, then compact zeros to the end.
+
+4. 26. Remove Duplicates from Sorted Array
+   Zoho: Round 2 Q59 — Print Array Without Duplicates.
+   Same duplicate-removal task; both can use a read/write pointer on sorted
+   data. Also useful for the deduplication step in Round 2 Q6 and Q111, which
+   merge two sorted arrays without repeats.
+
+5. 48. Rotate Image
+   Zoho: Round 2 Q91 — Rotate NxN Matrix 90/180/270/360.
+   Same in-place square-matrix rotation. Also directly relevant to Q104
+   (Matrix Rotation Equivalence) and Q105 (Rotation or Mirror Equivalence),
+   which apply/check matrix rotations and reflections.
+
+6. 53. Maximum Subarray (Kadane's algorithm)
+   Zoho: Round 2 Q76 — Maximum Sum Contiguous Subarray.
+   Same problem, including finding the maximum-sum contiguous subarray.
+
+7. 128. Longest Consecutive Sequence
+   Zoho: Round 2 Q57 — Longest Continuous Range in Array.
+   Very close: find the longest run of consecutive integer values even when
+   the input is not already in that order. The Zoho version may ask to print
+   all tied longest ranges as well as the values.
+
+8. 283. Move Zeroes
+   Zoho: Round 2 Q24 — Separate 0s and 1s in a Single Traversal.
+   Same one-pass partition/compaction family, with zeroes moved to one side.
+   Also close to Q4, which puts zeroes at the end after merging neighbours.
+
+SAME OR REUSABLE ALGORITHM / TECHNIQUE
+--------------------------------------
+
+9. 121. Best Time to Buy and Sell Stock
+   Zoho: Round 2 Q76 — Maximum Sum Contiguous Subarray (technique overlap).
+   A one-transaction stock profit can be reframed as a maximum subarray over
+   day-to-day price changes, so Kadane's idea applies. The stock problem is
+   still a distinct prompt and can also be solved by tracking the minimum
+   price so far.
+
+10. 136. Single Number
+    No clear matching Zoho question. It uses XOR/canceling pairs; the sheet's
+    frequency questions count repeated values instead, which is a different
+    core method.
+
+11. 169. Majority Element
+    Zoho: Round 2 Q8 — Frequency of All Numbers (Dynamic Memory); Q35 — Sort
+    by Frequency; Q37 — Second Most Frequent Number; Q50 — Count Occurrences
+    Using Hashing; Q14 — Top Three Repeated Numbers.
+    These share frequency counting with a map/hash table. None asks for a
+    majority element specifically; Q50 also mentions a hash-based occurrence
+    variant.
+
+12. 1752. Check if Array Is Sorted and Rotated
+    Weak conceptual overlap: Round 2 Q104/Q105 check matrix rotation or
+    rotation/mirror equivalence. Both involve recognizing rotations, but the
+    data structure and actual check differ. There is no direct array version
+    in the sheet.
+
+13. 1881. Maximum Value after Insertion
+    Weak greedy-construction overlap: Round 2 Q30 — Largest Number From
+    Array, and Q60 — Maximum K-Digit Number From Array, both construct a
+    maximum-valued number. Their input and comparison rules differ, so this
+    is not a direct match.
+
+14. 189. Rotate Array
+    Zoho: Round 2 Q91 — Rotate NxN Matrix; Q104/Q105 — Matrix Rotation
+    Equivalence / Rotation or Mirror Equivalence.
+    Rotation is the shared operation, but rotating a one-dimensional array
+    uses different index handling from rotating or comparing square matrices.
+
+15. 2149. Rearrange Array Elements by Sign
+    Zoho: Round 2 Q106 — Rearrange Max-Min Alternately; Q99 — Alternate Sort.
+    All rearrange elements into alternating/grouped positions. The ordering
+    rule differs: Q106/Q99 alternate by value order, while this problem
+    alternates by sign. Q114 (sort odd-position/even-position elements) has
+    a related positional-rearrangement idea.
+
+16. 27. Remove Element
+    Zoho: Round 2 Q31 — Remove Digit Occurrences Until List Empty; Q59 —
+    Print Array Without Duplicates.
+    General in-place filtering/write-pointer technique overlaps. The Zoho
+    prompts remove by digit or duplicate rule, rather than remove one chosen
+    array value, so these are not exact matches.
+
+17. 31. Next Permutation
+    Zoho: Round 2 Q12 — Distinct Permutations of a String; Q90 — All
+    Permutations of All Lengths.
+    Same permutation domain, but those Zoho questions enumerate permutations;
+    Next Permutation returns only the next lexicographic arrangement.
+
+18. 485. Max Consecutive Ones
+    Zoho: Round 2 Q41 — Insert 0 After K Consecutive 1s.
+    Both scan/count consecutive runs of ones. Q41 modifies a bit stream after
+    a run; this problem finds the longest run.
+
+19. 54. Spiral Matrix
+    Zoho: Round 3 Q6 — Progressive Matrix Programs (broad matrix-traversal
+    overlap only).
+    The sheet mentions diagonal helpers and paths, not spiral order itself;
+    no direct match found.
+
+20. 73. Set Matrix Zeroes
+    No clear match. The sheet has matrix traversal, path, search, rotation,
+    and game tasks, but no row/column-zero propagation requirement.
+
+21. 75. Sort Colors
+    Zoho: Round 2 Q24 — Separate 0s and 1s in a Single Traversal.
+    Related one-pass partitioning: Sort Colors partitions three categories,
+    while Q24 partitions two. Also a broad relation to Q21 (odd ascending,
+    even descending), but the sorting criteria and algorithm differ.
+
+22. Longest Subarray with Sum K
+    Zoho: Round 2 Q23 — Equilibrium Number; Q76 — Maximum Sum Contiguous
+    Subarray; Q84 — Largest Sum Subarray With No Negatives.
+    All concern contiguous subarrays/ranges or sums. Prefix-sum bookkeeping
+    from a common Longest Subarray with Sum K solution can also help with
+    equilibrium/prefix-sum variants, but none of these Zoho prompts asks for
+    the longest subarray with a target sum K. Q76 is Kadane's maximum-sum
+    task, not the same algorithm as the usual prefix-sum/hash-map solution.
+
+23. 2124. Check if All A's Appears Before All B's
+    No clear match. This is a string-order validation task; the sheet has
+    string filtering, palindrome, substring, and wildcard tasks, but none
+    checks this specific ordering condition.
+
+QUICK COUNT
+-----------
+Direct/very close matches: 8 local problems.
+Technique or broad conceptual overlaps: 12 local problems.
+No clear Zoho match: 3 local problems (136, 73, 2124).
+
+The same Zoho question can appear under multiple local problems when it
+shares a reusable technique. These labels distinguish that from an identical
+problem statement.
+
+

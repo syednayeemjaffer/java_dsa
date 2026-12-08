@@ -5,45 +5,81 @@ import java.util.Arrays;
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        int arr [] = {4,6,2,1,7,3};
+        int arr [] = {8, 3, 5, 2, 1, 7};
         MergeSort.mergesort(arr,0,arr.length);
         System.out.println(Arrays.toString(arr));
     }
 }
 
+//class MergeSort {
+//    public static void mergesort(int[]arr,int left,int rigth){
+//        if(rigth-left <= 1){
+//            return;
+//        }
+//        int mid = (left+rigth)/2;
+//        mergesort(arr,left,mid);
+//        mergesort(arr,mid,rigth);
+//
+//        sort(arr,left,mid,rigth);
+//    }
+//
+//    private static void sort(int []arr,int left,int mid,int right){
+//        int join[] = new int[right-left];
+//        int i = left , j = mid , k =0;
+//
+//        while (i<mid && j<right){
+//            if(arr[i]<arr[j]){
+//                join[k++]=arr[i++];
+//            }else {
+//                join[k++]=arr[j++];
+//            }
+//        }
+//
+//        while (i<mid){
+//            join[k++]=arr[i++];
+//        }
+//        while (j<right){
+//            join[k++]=arr[j++];
+//        }
+//
+//        for (k = 0;k<join.length;k++){
+//            arr[left+k] = join[k];
+//        }
+//    }
+//}
+
 class MergeSort {
     public static void mergesort(int[]arr,int left,int rigth){
-        if(rigth-left <= 1){
+        if (rigth-left <= 1){
             return;
         }
-        int mid = (left+rigth)/2;
+        int mid = (left + rigth)/2;
         mergesort(arr,left,mid);
         mergesort(arr,mid,rigth);
 
         sort(arr,left,mid,rigth);
     }
 
-    private static void sort(int []arr,int left,int mid,int right){
+    public static void sort(int []arr,int left,int mid,int right){
         int join[] = new int[right-left];
-        int i = left , j = mid , k =0;
+        int i = left, j = mid , k = 0;
 
         while (i<mid && j<right){
-            if(arr[i]<arr[j]){
-                join[k++]=arr[i++];
-            }else {
-                join[k++]=arr[j++];
+            if (arr[i] < arr[j]) {
+                join[k++] = arr[i++];
+            }
+            else{
+                join[k++] = arr[j++];
             }
         }
-
         while (i<mid){
-            join[k++]=arr[i++];
+            join[k++] = arr[i++];
         }
         while (j<right){
-            join[k++]=arr[j++];
+            join[k++] = arr[j++];
         }
-
-        for (k = 0;k<join.length;k++){
-            arr[left+k] = join[k];
+        for (int s = 0;s < join.length; s++){
+            arr[s+left] = join[s];
         }
     }
 }

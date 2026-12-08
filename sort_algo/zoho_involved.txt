@@ -1,0 +1,65 @@
+Zoho Sheet Matches for Sorting Algorithms
+=========================================
+
+Algorithms covered
+------------------
+* bubble_sort
+* insertion_sort
+* merge_sort
+* quick_sort
+* selection_sort
+
+The Zoho sheet does not specifically ask to implement any of these five
+sorting algorithms. They can be used to solve questions that require sorting,
+often with a custom comparison key or additional rearrangement logic.
+
+Zoho sorting tasks these algorithms can support
+-----------------------------------------------
+
+* Round 2 Q21 — Odd Ascending, Even Descending: sort the odd and even groups
+  separately, in ascending and descending order respectively.
+* Round 2 Q35 — Sort by Frequency (Descending): count frequencies first, then
+  sort by frequency and the specified tie-breaking rules.
+* Round 2 Q82 — Sort Numbers by Digits (Most Significant First): sort by the
+  string/lexicographic representation described in the question.
+* Round 2 Q114 — Sort Odd-Position / Even-Position Elements: sort the two
+  positional groups in opposite directions.
+* Round 2 Q28 — Sort by Minimum Prime Factor: calculate each number's key,
+  then sort by that key.
+* Round 2 Q49 — Sort Parts of an Array Using Peaks: sorting is relevant, but
+  the peak-based partitioning rule must be worked out separately.
+* Round 2 Q99 — Alternate Sort: sort first, then arrange values from the
+  required ends in alternating order.
+* Round 2 Q30 — Largest Number From Array: use a custom comparator that
+  compares concatenations a+b and b+a; ordinary numeric sorting is incorrect.
+* Round 2 Q11 — Next Greater Element: the sheet explicitly mentions an
+  O(n log n) sorting approach as one possible solution. Additional logic is
+  still needed to build the next-greater mapping.
+
+How each algorithm fits
+-----------------------
+
+* bubble_sort: supports ordinary or comparator-based sorting; simple but
+  generally O(n^2).
+* insertion_sort: supports those sorts; useful for small or nearly sorted
+  inputs, but generally O(n^2).
+* selection_sort: supports those sorts; generally O(n^2), and usually
+  unstable, so equal-key items may change relative order.
+* merge_sort: supports them with a comparator, is stable, and runs in
+  O(n log n) time with O(n) extra space in the standard array implementation.
+* quick_sort: supports them with a comparator; average O(n log n), worst-case
+  O(n^2). Typical in-place versions are not stable.
+
+Merge-related questions that do not ask for a sorting algorithm
+---------------------------------------------------------------
+
+* Round 2 Q6 — Merge Two Sorted Arrays Without Duplicates: the prompt says to
+  use one loop and no sorting. Use a two-pointer merge and skip duplicates.
+* Round 2 Q111 — Merge Two Sorted Arrays Without Repeats: the inputs are
+  already sorted, so merge them directly with pointers and skip repeats.
+* Round 2 Q51 — Merge Two Sorted Arrays in O(1) Extra Space: the standard
+  merge_sort implementation uses O(n) auxiliary space and does not satisfy
+  this constraint. This question concerns in-place merging of sorted arrays.
+
+These are algorithm/technique overlaps, not exact matches to implementing the
+five named sorting algorithms in an interview prompt.
