@@ -4,11 +4,105 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a98fd813-499f-4bfc-8b5f-3cb54e14de49" name="Changes" comment="" />
+    <list default="true" id="a98fd813-499f-4bfc-8b5f-3cb54e14de49" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../.idea/Array.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../1. Two Sum/1. Two Sum.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../118. Pascal's Triangle/118. Pascal's Triangle.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../121. Best Time to Buy and Sell Stock/121. Best Time to Buy and Sell Stock.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../128. Longest Consecutive Sequence/128. Longest Consecutive Sequence.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../136. Single Number/136. Single Number.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../167. Two Sum II - Input Array Is Sorted/.idea/167. Two Sum II - Input Array Is Sorted.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../167. Two Sum II - Input Array Is Sorted/Main/Main.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../169. Majority Element/169. Majority Element.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../1752. Check if Array Is Sorted and Rotated/1752. Check if Array Is Sorted and Rotated.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../1881. Maximum Value after Insertion/1881. Maximum Value after Insertion.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../189. Rotate Array/189. Rotate Array.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../2124. Check if All A's Appears Before All B's/2124. Check if All A's Appears Before All B's.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../2149. Rearrange Array Elements by Sign/2149. Rearrange Array Elements by Sign.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../2460. Apply Operations to an Array/2460. Apply Operations to an Array.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../27. Remove Element/27. Remove Element.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../283. Move Zeroes/283. Move Zeroes.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../31. Next Permutation/31. Next Permutation.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../48. Rotate Image/48. Rotate Image.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../485. Max Consecutive Ones/485. Max Consecutive Ones.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../53. Maximum Subarray(Kadane's algo)/53. Maximum Subarray(Kadane's algo).iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../54. Spiral Matrix/54. Spiral Matrix.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../73. Set Matrix Zeroes/73. Set Matrix Zeroes.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../75. Sort Colors/75. Sort Colors.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Longest Subarray with Sum K&#10;/Longest Subarray with Sum K.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../1. Two Sum/Main/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../1. Two Sum/Main/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Main/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/Main/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Main/Main.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Main/Solution.class" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000000000033" />
+      <entry key="MS500" value="1.0022174620190867" />
+      <entry key="S2" value="1.3650167864843683" />
+      <entry key="S5" value="2.039733951976283" />
+      <entry key="S10" value="2.6736558731599445" />
+      <entry key="S30" value="4.213483479864138" />
+      <entry key="S60" value="5.891358687472849" />
+      <entry key="M2" value="9.068420812198738" />
+      <entry key="M5" value="14.698715050497848" />
+      <entry key="M10" value="18.152476097056823" />
+      <entry key="M15" value="19.58750186105477" />
+      <entry key="M30" value="21.19578104937738" />
+      <entry key="H1" value="22.07186454077012" />
+      <entry key="H2" value="22.529223229665426" />
+      <entry key="H4" value="22.762908324572606" />
+      <entry key="D1" value="22.960245909384664" />
+      <entry key="W1" value="22.994314966272285" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="7.00940467E-316" />
+      <entry key="MS500" value="1.0239008018915455E-63" />
+      <entry key="S2" value="2.829513686623522E-16" />
+      <entry key="S5" value="1.0523320777298073E-6" />
+      <entry key="S10" value="0.0017380813380858376" />
+      <entry key="S30" value="0.28291512599115826" />
+      <entry key="S60" value="1.3177757184217156" />
+      <entry key="M2" value="3.5227103543122276" />
+      <entry key="M5" value="7.121125238646947" />
+      <entry key="M10" value="9.195892514531373" />
+      <entry key="M15" value="10.037451982596654" />
+      <entry key="M30" value="10.96867736831858" />
+      <entry key="H1" value="11.471126632287627" />
+      <entry key="H2" value="11.732168343935125" />
+      <entry key="H4" value="11.865223641974696" />
+      <entry key="D1" value="11.97741674128322" />
+      <entry key="W1" value="11.996770855048666" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.8467453123625288" />
+      <entry key="MS500" value="0.9687044345698307" />
+      <entry key="S2" value="1.308287888451276" />
+      <entry key="S5" value="1.9775110634977562" />
+      <entry key="S10" value="2.6300267457212954" />
+      <entry key="S30" value="4.4690303955694874" />
+      <entry key="S60" value="7.179138625322695" />
+      <entry key="M2" value="12.557842790964193" />
+      <entry key="M5" value="21.794434372830636" />
+      <entry key="M10" value="27.332182423210785" />
+      <entry key="M15" value="29.613222242510343" />
+      <entry key="M30" value="32.15807248114502" />
+      <entry key="H1" value="33.53965796783018" />
+      <entry key="H2" value="34.25968855332206" />
+      <entry key="H4" value="34.62727117671469" />
+      <entry key="D1" value="34.93751788171094" />
+      <entry key="W1" value="34.99106510790787" />
+    </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 2,
@@ -19,13 +113,30 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.Main.executor&quot;: &quot;Debug&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Debug",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
   }
-}</component>
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="a98fd813-499f-4bfc-8b5f-3cb54e14de49" name="Changes" comment="" />
@@ -35,5 +146,24 @@
       <updated>1783143648202</updated>
     </task>
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/Main/src/Main.java</url>
+          <line>17</line>
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/Main/src/Main.java</url>
+          <line>16</line>
+          <option name="timeStamp" value="6" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
