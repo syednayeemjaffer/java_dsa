@@ -5,37 +5,19 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a98fd813-499f-4bfc-8b5f-3cb54e14de49" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/../.idea/Array.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../1. Two Sum/1. Two Sum.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../118. Pascal's Triangle/118. Pascal's Triangle.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../121. Best Time to Buy and Sell Stock/121. Best Time to Buy and Sell Stock.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../128. Longest Consecutive Sequence/128. Longest Consecutive Sequence.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../136. Single Number/136. Single Number.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../167. Two Sum II - Input Array Is Sorted/.idea/167. Two Sum II - Input Array Is Sorted.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../167. Two Sum II - Input Array Is Sorted/Main/Main.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../169. Majority Element/169. Majority Element.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../1752. Check if Array Is Sorted and Rotated/1752. Check if Array Is Sorted and Rotated.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../1881. Maximum Value after Insertion/1881. Maximum Value after Insertion.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../189. Rotate Array/189. Rotate Array.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../2124. Check if All A's Appears Before All B's/2124. Check if All A's Appears Before All B's.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../2149. Rearrange Array Elements by Sign/2149. Rearrange Array Elements by Sign.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../2460. Apply Operations to an Array/2460. Apply Operations to an Array.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../27. Remove Element/27. Remove Element.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../283. Move Zeroes/283. Move Zeroes.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../31. Next Permutation/31. Next Permutation.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../48. Rotate Image/48. Rotate Image.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../485. Max Consecutive Ones/485. Max Consecutive Ones.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../53. Maximum Subarray(Kadane's algo)/53. Maximum Subarray(Kadane's algo).iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../54. Spiral Matrix/54. Spiral Matrix.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../73. Set Matrix Zeroes/73. Set Matrix Zeroes.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../75. Sort Colors/75. Sort Colors.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../Longest Subarray with Sum K&#10;/Longest Subarray with Sum K.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../1. Two Sum/Main/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../1. Two Sum/Main/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../1886. Determine Whether Matrix Can Be Obtained By Rotation/.idea/1886. Determine Whether Matrix Can Be Obtained By Rotation.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../27. Remove Element/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../.~lock.Zoho_Round2_and_Round3_Prioritized.odg#" beforeDir="false" afterPath="$PROJECT_DIR$/../../.~lock.Zoho_Round2_and_Round3_Prioritized.odg#" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Main/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/Main/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Main/Main.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Main/Solution.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../27. Remove Element/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../27. Remove Element/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../27. Remove Element/27. Remove Element.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../27. Remove Element/Main/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../27. Remove Element/Main/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../27. Remove Element/out/production/Main/Main.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../27. Remove Element/out/production/Main/Solution.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../48. Rotate Image/48. Rotate Image.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../1886. Determine Whether Matrix Can Be Obtained By Rotation/Main/Main.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../48. Rotate Image/out/production/Main/Main.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../48. Rotate Image/out/production/Main/Solution.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Zoho_Round2_and_Round3_Prioritized.odg" beforeDir="false" afterPath="$PROJECT_DIR$/../../Zoho_Round2_and_Round3_Prioritized.odg" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -113,23 +95,23 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.Main.executor": "Debug",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Main.executor&quot;: &quot;Debug&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -149,21 +131,5 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
-  </component>
-  <component name="XDebuggerManager">
-    <breakpoint-manager>
-      <breakpoints>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/Main/src/Main.java</url>
-          <line>17</line>
-          <option name="timeStamp" value="5" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/Main/src/Main.java</url>
-          <line>16</line>
-          <option name="timeStamp" value="6" />
-        </line-breakpoint>
-      </breakpoints>
-    </breakpoint-manager>
   </component>
 </project>
