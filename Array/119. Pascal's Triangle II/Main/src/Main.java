@@ -12,11 +12,18 @@ public class Main {
     }
 }
 
+
 class Solution {
-    public List<Integer> getRow(int rowIndex) {List<Integer> result = new ArrayList<>(Arrays.asList(1));
+    public List<Integer> getRow(int rowIndex) {
+        List<Integer> result = new ArrayList<>();
+        result.add(1);
 
-        for (int i =1;i < rowIndex;i++){
-
+        long previous = 1;
+        for (int i = 1; i <= rowIndex; i++) {
+            // Calculate the next Pascal's Triangle element
+            long next = ( previous * (rowIndex - i + 1) )/ i;
+            result.add((int) next);
+            previous = next;
         }
         return result;
     }
