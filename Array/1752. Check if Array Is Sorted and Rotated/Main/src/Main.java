@@ -11,22 +11,15 @@ public class Main {
     }
 }
 
-//1 2 3 4 5 6
-//2 3 4 5 6 1
-//3 4 5 6 1 2
-//4 5 6 1 2 3
-//5 6 1 2 3 4
-//6 1 2 3 4 5
 
 class Solution {
     public boolean check(int[] a) {
         int count = 0;
-        for(int i = 0;i<a.length;i++){
-            if(a[i]>a[(i+1) % a.length]){
-                count++;
+        for (int i=0;i<a.length;i++){
+            if (a[i] > a[(i+1) % a.length]){
+                count ++;
             }
-
-            if(count>1){
+            if (count > 1){
                 return false;
             }
         }

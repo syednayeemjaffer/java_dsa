@@ -5,7 +5,7 @@ import java.util.Arrays;
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        int []nums = {2,1,2,1,3,4,4};
+        int[] nums = new int[]{2, 2, 1};
         Solution s = new Solution();
         System.out.println(s.singleNumber(nums));
     }
@@ -13,9 +13,10 @@ public class Main {
 
 class Solution {
     public int singleNumber(int[] nums) {
-        int num = nums[0];
-        for (int i = 0;i<nums.length;i++){
-
+        int ans = 0;
+        for (int num : nums){
+            ans ^= num;
         }
+        return ans;
     }
 }

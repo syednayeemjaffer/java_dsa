@@ -6,6 +6,7 @@ import java.util.Arrays;
 public class Main {
     public static void main(String[] args) {
         int nums[] = {3,1,-2,-5,2,-4};
+//        int[] nums = new int[]{-1, 1};
         Solution s = new Solution();
         System.out.println(Arrays.toString(s.rearrangeArray(nums)));
     }// 3 ,

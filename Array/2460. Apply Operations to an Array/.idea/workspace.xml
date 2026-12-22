@@ -4,16 +4,123 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5fb75bba-2ea3-416d-a217-97ab83eae9f6" name="Changes" comment="" />
+    <list default="true" id="5fb75bba-2ea3-416d-a217-97ab83eae9f6" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../169. Majority Element/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../121. Best Time to Buy and Sell Stock/121. Best Time to Buy and Sell Stock.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../121. Best Time to Buy and Sell Stock/out/production/Main/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/../121. Best Time to Buy and Sell Stock/out/production/Main/Main.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../121. Best Time to Buy and Sell Stock/out/production/Main/Solution.class" beforeDir="false" afterPath="$PROJECT_DIR$/../121. Best Time to Buy and Sell Stock/out/production/Main/Solution.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../128. Longest Consecutive Sequence/Main/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../128. Longest Consecutive Sequence/Main/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../128. Longest Consecutive Sequence/out/production/Main/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/../128. Longest Consecutive Sequence/out/production/Main/Main.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../128. Longest Consecutive Sequence/out/production/Main/Solution.class" beforeDir="false" afterPath="$PROJECT_DIR$/../128. Longest Consecutive Sequence/out/production/Main/Solution.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../136. Single Number/Main/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../136. Single Number/Main/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../136. Single Number/out/production/Main/Solution.class" beforeDir="false" afterPath="$PROJECT_DIR$/../136. Single Number/out/production/Main/Solution.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../169. Majority Element/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../169. Majority Element/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../169. Majority Element/169. Majority Element.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../169. Majority Element/Main/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../169. Majority Element/Main/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../169. Majority Element/out/production/Main/Main.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../169. Majority Element/out/production/Main/Solution.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../1752. Check if Array Is Sorted and Rotated/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../1752. Check if Array Is Sorted and Rotated/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../1752. Check if Array Is Sorted and Rotated/1752. Check if Array Is Sorted and Rotated.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../1752. Check if Array Is Sorted and Rotated/Main/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../1752. Check if Array Is Sorted and Rotated/Main/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../1752. Check if Array Is Sorted and Rotated/out/production/Main/Solution.class" beforeDir="false" afterPath="$PROJECT_DIR$/../1752. Check if Array Is Sorted and Rotated/out/production/Main/Solution.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../1881. Maximum Value after Insertion/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../1881. Maximum Value after Insertion/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../1881. Maximum Value after Insertion/1881. Maximum Value after Insertion.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../1881. Maximum Value after Insertion/Main/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../1881. Maximum Value after Insertion/Main/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../1881. Maximum Value after Insertion/out/production/Main/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/../1881. Maximum Value after Insertion/out/production/Main/Main.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../1881. Maximum Value after Insertion/out/production/Main/Solution.class" beforeDir="false" afterPath="$PROJECT_DIR$/../1881. Maximum Value after Insertion/out/production/Main/Solution.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../189. Rotate Array/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../189. Rotate Array/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../189. Rotate Array/189. Rotate Array.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../189. Rotate Array/Main/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../189. Rotate Array/Main/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../189. Rotate Array/out/production/Main/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/../189. Rotate Array/out/production/Main/Main.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../189. Rotate Array/out/production/Main/Solution.class" beforeDir="false" afterPath="$PROJECT_DIR$/../189. Rotate Array/out/production/Main/Solution.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../2124. Check if All A's Appears Before All B's/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../2124. Check if All A's Appears Before All B's/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../2124. Check if All A's Appears Before All B's/2124. Check if All A's Appears Before All B's.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../2124. Check if All A's Appears Before All B's/Main/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../2124. Check if All A's Appears Before All B's/Main/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../2124. Check if All A's Appears Before All B's/out/production/Main/Solution.class" beforeDir="false" afterPath="$PROJECT_DIR$/../2124. Check if All A's Appears Before All B's/out/production/Main/Solution.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../2149. Rearrange Array Elements by Sign/2149. Rearrange Array Elements by Sign.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../2149. Rearrange Array Elements by Sign/Main/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../2149. Rearrange Array Elements by Sign/Main/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../2149. Rearrange Array Elements by Sign/out/production/Main/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/../2149. Rearrange Array Elements by Sign/out/production/Main/Main.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../2149. Rearrange Array Elements by Sign/out/production/Main/Solution.class" beforeDir="false" afterPath="$PROJECT_DIR$/../2149. Rearrange Array Elements by Sign/out/production/Main/Solution.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../2259. Remove Digit From Number to Maximize Result/Main/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../2259. Remove Digit From Number to Maximize Result/Main/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/2460. Apply Operations to an Array.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Main/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/Main/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../485. Max Consecutive Ones/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../485. Max Consecutive Ones/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../485. Max Consecutive Ones/485. Max Consecutive Ones.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../485. Max Consecutive Ones/Main/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../485. Max Consecutive Ones/Main/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Zoho_Round2_and_Round3_Prioritized.odg" beforeDir="false" afterPath="$PROJECT_DIR$/../../Zoho_Round2_and_Round3_Prioritized.odg" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 4,
-  "fromUser": false
-}]]></component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="0.008549169541099525" />
+      <entry key="MS500" value="0.3858200437647337" />
+      <entry key="S2" value="0.7881269847693428" />
+      <entry key="S5" value="0.9098765462846793" />
+      <entry key="S10" value="1.0160954419207424" />
+      <entry key="S30" value="2.3817188186150253" />
+      <entry key="S60" value="4.102583169648889" />
+      <entry key="M2" value="5.75543707966149" />
+      <entry key="M5" value="9.703890365109086" />
+      <entry key="M10" value="18.616847487995955" />
+      <entry key="M15" value="26.77147633698097" />
+      <entry key="M30" value="42.330114968936954" />
+      <entry key="H1" value="55.26798012472321" />
+      <entry key="H2" value="63.75237096998452" />
+      <entry key="H4" value="68.63205879530149" />
+      <entry key="D1" value="73.06919833252357" />
+      <entry key="W1" value="73.86611230964722" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000059323338475" />
+      <entry key="S2" value="1.1326668414076009" />
+      <entry key="S5" value="1.8680648491359153" />
+      <entry key="S10" value="2.828933210824429" />
+      <entry key="S30" value="4.894207013677342" />
+      <entry key="S60" value="6.52918689168268" />
+      <entry key="M2" value="8.019525021893287" />
+      <entry key="M5" value="11.288057654011931" />
+      <entry key="M10" value="17.80883408426536" />
+      <entry key="M15" value="23.80287566682995" />
+      <entry key="M30" value="35.6425025192397" />
+      <entry key="H1" value="45.83151019394611" />
+      <entry key="H2" value="52.648096336822654" />
+      <entry key="H4" value="56.61003078512799" />
+      <entry key="D1" value="60.236517346693866" />
+      <entry key="W1" value="60.8901227890395" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.1103379114825004" />
+      <entry key="MS500" value="0.6761245911372762" />
+      <entry key="S2" value="1.4064988901167075" />
+      <entry key="S5" value="2.4010029706255103" />
+      <entry key="S10" value="3.5618189649138903" />
+      <entry key="S30" value="7.1078591013643" />
+      <entry key="S60" value="10.517980594141555" />
+      <entry key="M2" value="13.704956876582978" />
+      <entry key="M5" value="20.953962666187245" />
+      <entry key="M10" value="36.395739634768475" />
+      <entry key="M15" value="50.5466874721156" />
+      <entry key="M30" value="77.95045903038145" />
+      <entry key="H1" value="101.08462145403243" />
+      <entry key="H2" value="116.39173285718978" />
+      <entry key="H4" value="125.2373401028399" />
+      <entry key="D1" value="133.30486538218335" />
+      <entry key="W1" value="134.75611211053015" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3G1wkLoDR3YPu1JsozwzpMcO0Zs" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -23,9 +130,25 @@
   "keyToString": {
     "Application.Main.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true"
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
   }
 }]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="5fb75bba-2ea3-416d-a217-97ab83eae9f6" name="Changes" comment="" />
@@ -35,5 +158,8 @@
       <updated>1783152531692</updated>
     </task>
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
 </project>
