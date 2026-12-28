@@ -9,20 +9,42 @@ public class Main {
         System.out.println(s.longestSubarray(arr,k));
     }
 }
+//class Solution {
+//    public int longestSubarray(int[] arr, int k) {
+//        HashMap<Integer,Integer> map = new HashMap<>();
+//        int prefix = 0;
+//        int max = 0;
+//        for (int i = 0;i<arr.length;i++){
+//            prefix += arr[i];
+//            if (prefix == k){
+//                max = i+1;
+//            }
+//            if (map.containsKey(prefix-k)){
+//                int val = i-map.get(prefix-k);
+//                max = Math.max(max,val);
+//            }
+//            if(!map.containsKey(prefix)){
+//                map.put(prefix,i);
+//            }
+//        }
+//        return max;
+//    }
+//}
+
 class Solution {
     public int longestSubarray(int[] arr, int k) {
         HashMap<Integer,Integer> map = new HashMap<>();
         int prefix = 0;
         int max = 0;
-        for (int i = 0;i<arr.length;i++){
+        for (int i =0;i<arr.length;i++){
             prefix += arr[i];
             if (prefix == k){
                 max = i+1;
             }
-            if (map.containsKey(prefix-k)){
-                max = Math.max(max,i-map.get(prefix-k));
+            if (map.containsKey(prefix - k)){
+                max = Math.max(max,i - map.get(prefix - k));
             }
-            if(!map.containsKey(prefix)){
+            if (!map.containsKey(prefix)){
                 map.put(prefix,i);
             }
         }
