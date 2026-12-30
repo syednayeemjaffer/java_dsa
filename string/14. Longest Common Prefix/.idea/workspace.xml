@@ -4,90 +4,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a306a52c-5cde-4886-b2ab-62e89e05abdc" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/../../binary search/1351. Count Negative Numbers in a Sorted Matrix/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../binary search/1351. Count Negative Numbers in a Sorted Matrix/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../binary search/1351. Count Negative Numbers in a Sorted Matrix/Main/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../binary search/1351. Count Negative Numbers in a Sorted Matrix/Main/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../binary search/1351. Count Negative Numbers in a Sorted Matrix/out/production/Main/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../binary search/1351. Count Negative Numbers in a Sorted Matrix/out/production/Main/Main.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../binary search/1351. Count Negative Numbers in a Sorted Matrix/out/production/Main/Solution.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../binary search/1351. Count Negative Numbers in a Sorted Matrix/out/production/Main/Solution.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../binary search/153. Find Minimum in Rotated Sorted Array/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../binary search/153. Find Minimum in Rotated Sorted Array/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../binary search/2529. Maximum Count of Positive Integer and Negative Integer/Main/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../binary search/2529. Maximum Count of Positive Integer and Negative Integer/Main/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../binary search/2529. Maximum Count of Positive Integer and Negative Integer/out/production/Main/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../binary search/2529. Maximum Count of Positive Integer and Negative Integer/out/production/Main/Main.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../binary search/2529. Maximum Count of Positive Integer and Negative Integer/out/production/Main/Solution.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../binary search/2529. Maximum Count of Positive Integer and Negative Integer/out/production/Main/Solution.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../binary search/34. Find First and Last Position of Element in Sorted Array/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../binary search/34. Find First and Last Position of Element in Sorted Array/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Main/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/Main/src/Main.java" afterDir="false" />
-    </list>
+    <list default="true" id="a306a52c-5cde-4886-b2ab-62e89e05abdc" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
-  </component>
-  <component name="NextEditCompletionFeaturesState">
-    <decayedCancelled>
-      <entry key="MS100" value="1.2E-322" />
-      <entry key="MS500" value="4.116237334405459E-65" />
-      <entry key="S2" value="8.009863331258826E-17" />
-      <entry key="S5" value="3.6453192228112683E-7" />
-      <entry key="S10" value="6.248754980790202E-4" />
-      <entry key="S30" value="0.1614352759575313" />
-      <entry key="S60" value="1.1119152283971827" />
-      <entry key="M2" value="3.9311113503352453" />
-      <entry key="M5" value="9.922954205216364" />
-      <entry key="M10" value="13.967679337753593" />
-      <entry key="M15" value="15.71336258088503" />
-      <entry key="M30" value="17.710817966272675" />
-      <entry key="H1" value="18.816194786748397" />
-      <entry key="H2" value="19.39792629115953" />
-      <entry key="H4" value="19.696372831900067" />
-      <entry key="D1" value="19.94903159483554" />
-      <entry key="W1" value="19.99270983385032" />
-    </decayedCancelled>
-    <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000000000000582" />
-      <entry key="S5" value="1.0000076558056603" />
-      <entry key="S10" value="1.0041949469356264" />
-      <entry key="S30" value="1.4133859670749551" />
-      <entry key="S60" value="2.8351330756705253" />
-      <entry key="M2" value="6.144243596639897" />
-      <entry key="M5" value="12.765957370705598" />
-      <entry key="M10" value="17.244162825394355" />
-      <entry key="M15" value="19.18919429295542" />
-      <entry key="M30" value="21.42472021888715" />
-      <entry key="H1" value="22.666478430374692" />
-      <entry key="H2" value="23.32131012267178" />
-      <entry key="H4" value="23.65761331144106" />
-      <entry key="D1" value="23.94250793538264" />
-      <entry key="W1" value="23.991776307792627" />
-    </decayedSelected>
-    <decayedShown>
-      <entry key="MS100" value="0.0076517210748978624" />
-      <entry key="MS500" value="0.37735649213013994" />
-      <entry key="S2" value="0.7837687734420794" />
-      <entry key="S5" value="0.9071493027083967" />
-      <entry key="S10" value="0.9570548027906741" />
-      <entry key="S30" value="1.5307463378772503" />
-      <entry key="S60" value="3.842930125385902" />
-      <entry key="M2" value="9.907991618775151" />
-      <entry key="M5" value="22.5136013925426" />
-      <entry key="M10" value="31.083771556277824" />
-      <entry key="M15" value="34.805034335181794" />
-      <entry key="M30" value="39.07966374993733" />
-      <entry key="H1" value="41.45273237480261" />
-      <entry key="H2" value="42.70373396131403" />
-      <entry key="H4" value="43.34609781767826" />
-      <entry key="D1" value="43.89020541065656" />
-      <entry key="W1" value="43.98429507334316" />
-    </decayedShown>
-  </component>
-  <component name="ProjectColorInfo">{
-  &quot;associatedIndex&quot;: 6,
-  &quot;fromUser&quot;: false
-}</component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 6,
+  "fromUser": false
+}]]></component>
   <component name="ProjectId" id="3GrrCbu0fwCbxMbXbKWgB9xwYpP" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -97,25 +23,9 @@
   "keyToString": {
     "Application.Main.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm"
+    "RunOnceActivity.ShowReadmeOnStart": "true"
   }
 }]]></component>
-  <component name="SharedIndexes">
-    <attachedChunks>
-      <set>
-        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
-      </set>
-    </attachedChunks>
-  </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="a306a52c-5cde-4886-b2ab-62e89e05abdc" name="Changes" comment="" />
@@ -125,18 +35,5 @@
       <updated>1784740404931</updated>
     </task>
     <servers />
-  </component>
-  <component name="TypeScriptGeneratedFilesManager">
-    <option name="version" value="3" />
-  </component>
-  <component name="XDebuggerManager">
-    <breakpoint-manager>
-      <breakpoints>
-        <breakpoint enabled="true" type="java-exception">
-          <properties class="java.lang.StringIndexOutOfBoundsException" package="java.lang" />
-          <option name="timeStamp" value="1" />
-        </breakpoint>
-      </breakpoints>
-    </breakpoint-manager>
   </component>
 </project>
