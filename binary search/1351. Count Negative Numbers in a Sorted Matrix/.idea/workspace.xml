@@ -1,19 +1,93 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AirWorkflowSchedules"><![CDATA[{}]]></component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="59877936-8df5-4630-a736-16ef445c3e6c" name="Changes" comment="" />
+    <list default="true" id="59877936-8df5-4630-a736-16ef445c3e6c" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../../.~lock.Zoho_Round2_and_Round3_Prioritized.odg#" beforeDir="false" afterPath="$PROJECT_DIR$/../../.~lock.Zoho_Round2_and_Round3_Prioritized.odg#" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Zoho_Round2_and_Round3_Prioritized.odg" beforeDir="false" afterPath="$PROJECT_DIR$/../../Zoho_Round2_and_Round3_Prioritized.odg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Zoho_Round2_and_Round3_Prioritized.pdf" beforeDir="false" afterPath="$PROJECT_DIR$/../../Zoho_Round2_and_Round3_Prioritized.pdf" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Main/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/Main/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../153. Find Minimum in Rotated Sorted Array/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../153. Find Minimum in Rotated Sorted Array/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../153. Find Minimum in Rotated Sorted Array/Main/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../153. Find Minimum in Rotated Sorted Array/Main/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../153. Find Minimum in Rotated Sorted Array/out/production/Main/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/../153. Find Minimum in Rotated Sorted Array/out/production/Main/Main.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../153. Find Minimum in Rotated Sorted Array/out/production/Main/Solution.class" beforeDir="false" afterPath="$PROJECT_DIR$/../153. Find Minimum in Rotated Sorted Array/out/production/Main/Solution.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../35. Search Insert Position/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../35. Search Insert Position/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 6,
-  "fromUser": false
-}]]></component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="4.2770929179482646E-133" />
+      <entry key="MS500" value="4.2710657152108864E-27" />
+      <entry key="S2" value="5.317551926586101E-7" />
+      <entry key="S5" value="0.005933837283123256" />
+      <entry key="S10" value="0.13326183648534082" />
+      <entry key="S30" value="1.0622010238913098" />
+      <entry key="S60" value="1.7933184129713209" />
+      <entry key="M2" value="2.613904860358859" />
+      <entry key="M5" value="5.636517600136816" />
+      <entry key="M10" value="9.231556420681024" />
+      <entry key="M15" value="11.184942065252226" />
+      <entry key="M30" value="13.715543838642208" />
+      <entry key="H1" value="15.2505425255227" />
+      <entry key="H2" value="16.096641162329504" />
+      <entry key="H4" value="16.540921539079044" />
+      <entry key="D1" value="16.92243810947871" />
+      <entry key="W1" value="16.988893764022773" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0000001200384558" />
+      <entry key="MS500" value="1.0412918263638478" />
+      <entry key="S2" value="1.4566579654530831" />
+      <entry key="S5" value="1.8677472230694998" />
+      <entry key="S10" value="2.3797182865331976" />
+      <entry key="S30" value="3.745981588899719" />
+      <entry key="S60" value="4.6263303763542645" />
+      <entry key="M2" value="5.6905911657103285" />
+      <entry key="M5" value="9.295978728805904" />
+      <entry key="M10" value="13.165999932534636" />
+      <entry key="M15" value="15.185340765930905" />
+      <entry key="M30" value="17.745843277397853" />
+      <entry key="H1" value="19.27510143434266" />
+      <entry key="H2" value="20.11154756683471" />
+      <entry key="H4" value="20.54906856736557" />
+      <entry key="D1" value="20.923895596690418" />
+      <entry key="W1" value="20.98910446064597" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.008373232271649524" />
+      <entry key="MS500" value="0.40259522122437624" />
+      <entry key="S2" value="1.1587845584327578" />
+      <entry key="S5" value="1.6984101487695198" />
+      <entry key="S10" value="2.3855489717087086" />
+      <entry key="S30" value="4.733912467257634" />
+      <entry key="S60" value="6.372672226118523" />
+      <entry key="M2" value="8.274381688601471" />
+      <entry key="M5" value="14.911063752328888" />
+      <entry key="M10" value="22.381880412075283" />
+      <entry key="M15" value="26.35812001558082" />
+      <entry key="M30" value="31.45422450530017" />
+      <entry key="H1" value="34.52174069282302" />
+      <entry key="H2" value="36.206149167297276" />
+      <entry key="H4" value="37.08894734487335" />
+      <entry key="D1" value="37.84615663266449" />
+      <entry key="W1" value="37.97797284695635" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3GGrwTxkJcvdPdU1IbguahX1nOt" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -21,11 +95,27 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
-    "Application.Main.executor": "Debug",
+    "Application.Main.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true"
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
   }
 }]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-c43a25bc677f-intellij.indexing.shared.core-IU-263.9005.84" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="59877936-8df5-4630-a736-16ef445c3e6c" name="Changes" comment="" />
@@ -35,6 +125,9 @@
       <updated>1783608991457</updated>
     </task>
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -53,6 +146,26 @@
           <url>file://$PROJECT_DIR$/Main/src/Main.java</url>
           <line>31</line>
           <option name="timeStamp" value="25" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/Main/src/Main.java</url>
+          <line>43</line>
+          <option name="timeStamp" value="26" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/Main/src/Main.java</url>
+          <line>45</line>
+          <option name="timeStamp" value="27" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/Main/src/Main.java</url>
+          <line>46</line>
+          <option name="timeStamp" value="28" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/Main/src/Main.java</url>
+          <line>48</line>
+          <option name="timeStamp" value="29" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
