@@ -1,19 +1,86 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AirWorkflowSchedules"><![CDATA[{}]]></component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a306a52c-5cde-4886-b2ab-62e89e05abdc" name="Changes" comment="" />
+    <list default="true" id="a306a52c-5cde-4886-b2ab-62e89e05abdc" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../../binary search/1351. Count Negative Numbers in a Sorted Matrix/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../binary search/1351. Count Negative Numbers in a Sorted Matrix/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Main/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/Main/src/Main.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 6,
-  "fromUser": false
-}]]></component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="3.439692188420573E-163" />
+      <entry key="S2" value="2.4217532711616736E-41" />
+      <entry key="S5" value="5.670899594649094E-17" />
+      <entry key="S10" value="7.530537560260635E-9" />
+      <entry key="S30" value="0.0019602876393811585" />
+      <entry key="S60" value="0.04527262107476284" />
+      <entry key="M2" value="0.28270491736957826" />
+      <entry key="M5" value="1.6920100975860448" />
+      <entry key="M10" value="4.311473386520473" />
+      <entry key="M15" value="6.289737768333427" />
+      <entry key="M30" value="9.528671247605175" />
+      <entry key="H1" value="11.89862999195562" />
+      <entry key="H2" value="13.343911202521364" />
+      <entry key="H4" value="14.14361089119548" />
+      <entry key="D1" value="14.853149543499988" />
+      <entry key="W1" value="14.978918023162285" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.00000000008884" />
+      <entry key="MS500" value="1.010227314694007" />
+      <entry key="S2" value="1.575460469599804" />
+      <entry key="S5" value="2.7209173282926855" />
+      <entry key="S10" value="3.591572173564917" />
+      <entry key="S30" value="4.451577487733429" />
+      <entry key="S60" value="4.715998080962965" />
+      <entry key="M2" value="4.95900752150186" />
+      <entry key="M5" value="6.770848005570058" />
+      <entry key="M10" value="10.912201773731304" />
+      <entry key="M15" value="14.12263897841241" />
+      <entry key="M30" value="19.34526705481767" />
+      <entry key="H1" value="23.120214412076425" />
+      <entry key="H2" value="25.40246751995808" />
+      <entry key="H4" value="26.65906491321743" />
+      <entry key="D1" value="27.770403359493415" />
+      <entry key="W1" value="27.967047523050137" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.06337246748975095" />
+      <entry key="MS500" value="0.5809844966607556" />
+      <entry key="S2" value="1.3317780013954459" />
+      <entry key="S5" value="2.511576915606937" />
+      <entry key="S10" value="3.442530108936824" />
+      <entry key="S30" value="4.3888363882184365" />
+      <entry key="S60" value="4.7252692177551125" />
+      <entry key="M2" value="5.219872568271027" />
+      <entry key="M5" value="8.447357543515876" />
+      <entry key="M10" value="15.209314509406969" />
+      <entry key="M15" value="20.399429725628387" />
+      <entry key="M30" value="28.864724413155184" />
+      <entry key="H1" value="35.0132469380043" />
+      <entry key="H2" value="38.743280492407365" />
+      <entry key="H4" value="40.80104422705418" />
+      <entry key="D1" value="42.6232688173829" />
+      <entry key="W1" value="42.945924655263234" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3GrrCbu0fwCbxMbXbKWgB9xwYpP" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -23,9 +90,25 @@
   "keyToString": {
     "Application.Main.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true"
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
   }
 }]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-c43a25bc677f-intellij.indexing.shared.core-IU-263.9005.84" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="a306a52c-5cde-4886-b2ab-62e89e05abdc" name="Changes" comment="" />
@@ -35,5 +118,29 @@
       <updated>1784740404931</updated>
     </task>
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/Main/src/Main.java</url>
+          <line>28</line>
+          <option name="timeStamp" value="10" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/Main/src/Main.java</url>
+          <line>29</line>
+          <option name="timeStamp" value="11" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/Main/src/Main.java</url>
+          <line>30</line>
+          <option name="timeStamp" value="12" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>

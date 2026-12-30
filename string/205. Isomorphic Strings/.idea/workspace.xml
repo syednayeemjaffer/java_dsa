@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AirWorkflowSchedules"><![CDATA[{}]]></component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
@@ -10,10 +11,72 @@
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 7,
-  "fromUser": false
-}]]></component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.5392848439792939" />
+      <entry key="MS500" value="4.230835532555865" />
+      <entry key="S2" value="11.52934685354381" />
+      <entry key="S5" value="21.754249119302717" />
+      <entry key="S10" value="32.62975573284845" />
+      <entry key="S30" value="48.567807470489655" />
+      <entry key="S60" value="56.66900858856415" />
+      <entry key="M2" value="62.882639355418384" />
+      <entry key="M5" value="67.95027821032996" />
+      <entry key="M10" value="71.07071542993532" />
+      <entry key="M15" value="73.92907843717563" />
+      <entry key="M30" value="80.85384940642945" />
+      <entry key="H1" value="87.94633589451311" />
+      <entry key="H2" value="93.16388661424892" />
+      <entry key="H4" value="96.34930869742892" />
+      <entry key="D1" value="99.35627532715183" />
+      <entry key="W1" value="99.90713376511643" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.7575823549408366E-256" />
+      <entry key="MS500" value="7.062901291858103E-52" />
+      <entry key="S2" value="1.630218375812345E-13" />
+      <entry key="S5" value="7.671818392932666E-6" />
+      <entry key="S10" value="0.00276980475718644" />
+      <entry key="S30" value="0.14043748787895563" />
+      <entry key="S60" value="0.3747499004748565" />
+      <entry key="M2" value="0.6121867271285515" />
+      <entry key="M5" value="0.8986552231047137" />
+      <entry key="M10" value="2.3365888442321148" />
+      <entry key="M15" value="4.844291019294593" />
+      <entry key="M30" value="11.931996548032844" />
+      <entry key="H1" value="19.603979887256184" />
+      <entry key="H2" value="25.362105610777945" />
+      <entry key="H4" value="28.90978353690446" />
+      <entry key="D1" value="32.27704906334383" />
+      <entry key="W1" value="32.89566079845057" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.4985763910542225" />
+      <entry key="MS500" value="4.2005025848426225" />
+      <entry key="S2" value="11.507906358045446" />
+      <entry key="S5" value="21.737410436980507" />
+      <entry key="S10" value="32.617279710771584" />
+      <entry key="S30" value="48.673312575352554" />
+      <entry key="S60" value="57.00156615091097" />
+      <entry key="M2" value="63.46070606120819" />
+      <entry key="M5" value="68.83013305620678" />
+      <entry key="M10" value="73.39332797998854" />
+      <entry key="M15" value="78.75937947870524" />
+      <entry key="M30" value="92.77239547896095" />
+      <entry key="H1" value="107.54013415710625" />
+      <entry key="H2" value="118.51961221985081" />
+      <entry key="H4" value="125.25550647567239" />
+      <entry key="D1" value="131.63266430645612" />
+      <entry key="W1" value="132.8026986287776" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3GuWuZa2r8tK7sESuT7ZooRqbAO" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -23,9 +86,25 @@
   "keyToString": {
     "Application.Main.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true"
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
   }
 }]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-c43a25bc677f-intellij.indexing.shared.core-IU-263.9005.84" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="ea61ffd1-c5ba-4a69-aa62-553bc6a24bc8" name="Changes" comment="" />
@@ -35,5 +114,8 @@
       <updated>1784822158154</updated>
     </task>
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
 </project>

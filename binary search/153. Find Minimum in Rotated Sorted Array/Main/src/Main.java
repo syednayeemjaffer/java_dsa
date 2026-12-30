@@ -2,7 +2,7 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        int nums[] = {11,13,14,15,17};
+        int nums[] = {1,1,1,1,1,1};
         Solution s = new Solution();
         System.out.println(s.findMin(nums));
     }
@@ -10,16 +10,16 @@ public class Main {
 
 class Solution {
     public int findMin(int[] nums) {
-        int low = 0,high=nums.length-1,out = Integer.MAX_VALUE;
-        while (low <= high){
-            int mid = low +  (high-low) / 2;
-            if(nums[low] <= nums[mid]){
-                out = Math.min(out,nums[low]);
-                low = mid +1;
+        int left =0, right = nums.length -1;
+
+        while (left<right){
+            int mid = (left + right) / 2;
+            if (nums[mid] < nums[right]){
+                right = mid;
             }else {
-                out = Math.min(out,nums[mid]);
-                high = mid -1;            }
+                left = mid+1;
+            }
         }
-        return out;
+        return nums[left];
     }
 }
