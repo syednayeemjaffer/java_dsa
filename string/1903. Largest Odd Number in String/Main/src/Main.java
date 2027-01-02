@@ -8,16 +8,27 @@ public class Main {
     }
 }
 
+//class Solution {
+//    public String largestOddNumber(String num) {
+//        int i = num.length();
+//        while (i>0){
+//            String s = num.substring(0,i);
+//            int test = s.charAt(i-1) - '0';
+//            if(test % 2 != 0){
+//                return s;
+//            }
+//            i--;
+//        }
+//        return "";
+//    }
+//}
+
 class Solution {
     public String largestOddNumber(String num) {
-        int i = num.length();
-        while (i>0){
-            String s = num.substring(0,i);
-            int test = s.charAt(i-1) - '0';
-            if(test % 2 != 0){
-                return s;
+        for (int i=num.length()-1; i>=0;i--){
+            if (num.charAt(i) % 2 != 0){
+                return num.substring(0,i+1);
             }
-            i--;
         }
         return "";
     }

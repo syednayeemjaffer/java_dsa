@@ -22,17 +22,34 @@ public class Main {
 //    }
 //}
 
+//class Solution {
+//    public boolean isAnagram(String s, String t) {
+//        if (s.length() != t.length())
+//            return false;
+//        int[] arr1 = new int[256];
+//        int[] arr2 = new int[256];
+//
+//        for (int i=0;i<s.length();i++){
+//            arr1[s.charAt(i)] += 1;
+//            arr2[t.charAt(i)] += 1;
+//        }
+//        return Arrays.equals(arr1,arr2);
+//    }
+//}
 class Solution {
     public boolean isAnagram(String s, String t) {
         if (s.length() != t.length())
             return false;
         int[] arr1 = new int[256];
-        int[] arr2 = new int[256];
 
         for (int i=0;i<s.length();i++){
-            arr1[s.charAt(i)] += 1;
-            arr2[t.charAt(i)] += 1;
+            arr1[s.charAt(i)]++;
+            arr1[t.charAt(i)]--;
         }
-        return Arrays.equals(arr1,arr2);
+        for (int i : arr1){
+            if (i != 0)
+                return false;
+        }
+        return true;
     }
 }

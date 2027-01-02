@@ -4,16 +4,93 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="15f5098c-e48e-42bf-9445-0aad833bafcc" name="Changes" comment="" />
+    <list default="true" id="15f5098c-e48e-42bf-9445-0aad833bafcc" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../../Zoho_Round2_and_Round3_Prioritized.odg" beforeDir="false" afterPath="$PROJECT_DIR$/../../Zoho_Round2_and_Round3_Prioritized.odg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../1021. Remove Outermost Parentheses/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../1021. Remove Outermost Parentheses/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../1021. Remove Outermost Parentheses/Main/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../1021. Remove Outermost Parentheses/Main/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../1021. Remove Outermost Parentheses/out/production/Main/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/../1021. Remove Outermost Parentheses/out/production/Main/Main.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../1021. Remove Outermost Parentheses/out/production/Main/Solution.class" beforeDir="false" afterPath="$PROJECT_DIR$/../1021. Remove Outermost Parentheses/out/production/Main/Solution.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Main/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/Main/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../242. Valid Anagram/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../242. Valid Anagram/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../242. Valid Anagram/Main/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../242. Valid Anagram/Main/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../242. Valid Anagram/out/production/Main/Solution.class" beforeDir="false" afterPath="$PROJECT_DIR$/../242. Valid Anagram/out/production/Main/Solution.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../451. Sort Characters By Frequency/Main/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../451. Sort Characters By Frequency/Main/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../451. Sort Characters By Frequency/out/production/Main/Solution.class" beforeDir="false" afterPath="$PROJECT_DIR$/../451. Sort Characters By Frequency/out/production/Main/Solution.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../796. Rotate String/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../796. Rotate String/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../796. Rotate String/Main/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../796. Rotate String/Main/src/Main.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 5,
-  "fromUser": false
-}]]></component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000000616241851" />
+      <entry key="S2" value="1.0280180429928218" />
+      <entry key="S5" value="1.23931786454931" />
+      <entry key="S10" value="1.489202207192146" />
+      <entry key="S30" value="1.8102987395526033" />
+      <entry key="S60" value="2.241995335366631" />
+      <entry key="M2" value="3.7037711929947013" />
+      <entry key="M5" value="7.309729685164646" />
+      <entry key="M10" value="9.93028519014599" />
+      <entry key="M15" value="11.091084101553982" />
+      <entry key="M30" value="12.437094831486187" />
+      <entry key="H1" value="13.189245927057371" />
+      <entry key="H2" value="13.587003807226115" />
+      <entry key="H4" value="13.791559056555425" />
+      <entry key="D1" value="13.964986708549233" />
+      <entry key="W1" value="13.994991368823761" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="3.3333974166261144E-14" />
+      <entry key="MS500" value="0.002047562206928548" />
+      <entry key="S2" value="0.2866193765350435" />
+      <entry key="S5" value="0.8918874700130901" />
+      <entry key="S10" value="1.3284532847807597" />
+      <entry key="S30" value="1.8149247311190535" />
+      <entry key="S60" value="2.6226471119344237" />
+      <entry key="M2" value="4.921224518230303" />
+      <entry key="M5" value="9.576822009021773" />
+      <entry key="M10" value="12.601818591777233" />
+      <entry key="M15" value="13.886768791342847" />
+      <entry key="M30" value="15.344333077117758" />
+      <entry key="H1" value="16.14566042637998" />
+      <entry key="H2" value="16.56597148839854" />
+      <entry key="H4" value="16.78124109316419" />
+      <entry key="D1" value="16.963295280541132" />
+      <entry key="W1" value="16.994750436987466" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="2.4207007776394292E-8" />
+      <entry key="MS500" value="0.030085416475190287" />
+      <entry key="S2" value="0.5943689994836954" />
+      <entry key="S5" value="1.6309478346163637" />
+      <entry key="S10" value="2.492007919339761" />
+      <entry key="S30" value="3.489954654075868" />
+      <entry key="S60" value="4.779815187543782" />
+      <entry key="M2" value="8.556496173744168" />
+      <entry key="M5" value="16.837949872547142" />
+      <entry key="M10" value="22.501046461378788" />
+      <entry key="M15" value="24.955255065440724" />
+      <entry key="M30" value="27.769062129887306" />
+      <entry key="H1" value="29.328431645061304" />
+      <entry key="H2" value="30.149661606007378" />
+      <entry key="H4" value="30.571123782297907" />
+      <entry key="D1" value="30.927999845028783" />
+      <entry key="W1" value="30.989701431681187" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3Gri00ADrruoXQDi7dvB7XPBypC" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -23,9 +100,25 @@
   "keyToString": {
     "Application.Main.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true"
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
   }
 }]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="15f5098c-e48e-42bf-9445-0aad833bafcc" name="Changes" comment="" />
@@ -35,5 +128,8 @@
       <updated>1784735871263</updated>
     </task>
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
 </project>

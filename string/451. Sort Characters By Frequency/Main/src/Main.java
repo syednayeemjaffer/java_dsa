@@ -12,26 +12,61 @@ public class Main {
 
 class Solution {
     public String frequencySort(String s) {
-        char res[]=new char[s.length()];
-        int freq[]=new int[128];
-        for(char ch:s.toCharArray()){
-            freq[ch]++;
+        char result[] = new char[s.length()];
+        int freq[] = new int[128];
+
+        for (char c : s.toCharArray()){
+            freq[c]++;
         }
-        int ind=0;
-        while(ind<s.length()){
+
+        int index=0;
+        while (index<result.length){
             int max=0;
-            char maxch=0;
-            for(int i=0;i<128;i++){
+            char maxChar = 0;
+            for (int i=0;i<128;i++){
                 if(freq[i]>max){
                     max=freq[i];
-                    maxch=(char)i;
+                    maxChar=(char)i;
                 }
             }
-            while(max-->0){
-                res[ind++]=maxch;
+            while(max>0){
+                result[index++]=maxChar;
+                max--;
             }
-            freq[maxch]=0;
+            freq[maxChar] = 0;
         }
-        return new String(res);
+        return new String(result);
     }
 }
+
+//class Solution {
+//    public String frequencySort(String s) {
+//        int[] count = new int[128];
+//        int maxCount = 0;
+//
+//        for (char c : s.toCharArray()){
+//            count[c]++;
+//            maxCount = Math.max(maxCount,count[c]);
+//        }
+//        List<Character>[] bucket = new ArrayList[maxCount+1];
+//        for (int i=0; i < 128; i++){
+//            if (count[i] > 0){
+//                if (bucket[count[i]] == null){
+//                    bucket[count[i]] = new ArrayList<>();
+//                }
+//                bucket[count[i]].add((char) i);
+//            }
+//        }
+//        StringBuilder str = new StringBuilder();
+//        for (int i=maxCount ; i>=1;i--){
+//            if (bucket[i] != null){
+//                for (char c : bucket[i]){
+//                    for (int j=0; j<i;j++){
+//                        str.append(c);
+//                    }
+//                }
+//        }
+//    }
+//        return str.toString();
+//    }
+//}
